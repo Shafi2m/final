@@ -1,0 +1,229 @@
+.helpform-body {
+    width: 100%;
+    min-height: calc(100vh - 124px);
+    background-color: #1C1C27;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 30px 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+body{
+    background-color: #1C1C27;
+    margin: 0;
+}
+.helpform-container {
+    width: 100%;
+    max-width: 820px;
+    background-color: #28293D;
+    border-radius: 5px;
+    padding: 0 18px 24px;
+    box-sizing: border-box;
+}
+
+.helpform {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.helpform-heading {
+    text-align: center;
+    color: white;
+    border-bottom: 1px solid #1C1C27;
+    padding: 10px 0 5px;
+    margin-bottom: 14px;
+}
+
+.helpform-heading h3 {
+    font-size: 14px;
+    font-weight: 600;
+    margin: 0;
+    line-height: 20px;
+}
+
+.helpform-input {
+    width: 100%;
+    height: 53px;
+    box-sizing: border-box;
+    background-color: #1C1C27;
+    border: none;
+    border-radius: 4px;
+    padding: 0 20px;
+    color: white;
+    font-size: 16px;
+    outline: none;
+}
+
+.helpform-input::placeholder {
+    color: #eeeeee;
+}
+
+.helpform-dropdown-wrapper {
+    width: 100%;
+    position: relative;
+}
+
+.helpform-dropdown {
+    width: 100%;
+    height: 53px;
+    appearance: none;
+    box-sizing: border-box;
+    background-color: #15151E;
+    border: 1px solid #000000;
+    border-radius: 4px;
+    padding: 0 45px 0 18px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    outline: none;
+}
+
+.helpform-dropdown option {
+    background-color: #29293e;
+    color: white;
+}
+
+.helpform-arrow {
+    position: absolute;
+    right: 18px;
+    top: 18px;
+    width: 13px;
+    height: 13px;
+    border-right: 3px solid #3D7BFA;
+    border-bottom: 3px solid #3D7BFA;
+    transform: rotate(45deg);
+    pointer-events: none;
+}
+
+
+.helpform-description {
+    width: 100%;
+    height: 146px;
+    box-sizing: border-box;
+    background-color: #1C1C27;
+    border: none;
+    border-radius: 4px;
+    padding: 14px 7px;
+    color: white;
+    font-size: 16px;
+    font-family: inherit;
+    resize: vertical;
+    outline: none;
+}
+
+.helpform-description::placeholder {
+    color: #eeeeee;
+}
+
+
+.helpform-dropzone {
+    width: 100%;
+    min-height: 106px;
+    box-sizing: border-box;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: transparent;
+    border: 1px dashed #000000;
+    cursor: pointer;
+}
+
+.helpform-dropzone p {
+    text-align: center;
+    color: rgba(255, 255, 255, 0.35);
+    font-size: 13px;
+    margin: 0;
+    pointer-events: none;
+}
+
+.helpform-dropzone.dragging {
+    background-color: #343450;
+    border-color: #3D7BFA;
+}
+
+.helpform-attach-button {
+    position: absolute;
+    right: 7px;
+    bottom: 10px;
+    width: 25px;
+    height: 25px;
+    background-color: #3D7BFA;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+/* uploaded files */
+
+.helpform-file-list {
+    list-style: none;
+    padding: 0;
+    margin: -8px 0 0;
+
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.helpform-file-list li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #1c1c26;
+    color: white;
+
+    padding: 8px 12px;
+    border-radius: 4px;
+
+    font-size: 13px;
+}
+
+.helpform-file-list button {
+    background: none;
+    border: none;
+    color: #3D7BFA;
+    cursor: pointer;
+}
+
+/* confirm button */
+
+.helpform-confirm {
+    width: 30%;
+    min-width: 180px;
+    height: 33px;
+    align-self: center;
+    margin-top: 15px;
+    background-color: #3D7BFA;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    font-size: 11px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.helpform-confirm:hover {
+    background-color: #3D7BFA;
+}
+
+.helpform-confirm:active {
+    transform: scale(0.98);
+}
+
+.header{
+    color: white;
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 50px;
+    display: flex;
+    flex-direction: row;
+}

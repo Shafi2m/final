@@ -1,0 +1,208 @@
+.ticket-review-page {
+  min-height: 100vh;
+  background-color: #1C1C27;
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+.ticket-review-wrapper {
+  flex: 1;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 36px 48px 48px 48px;
+  display: flex;
+  flex-direction: column;
+}
+
+.ticket-card {
+  flex: 1;
+  width: 100%;
+  box-sizing: border-box;
+  background-color: #28293D;
+  border-radius: 6px;
+  padding: 40px 48px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Top bar with Ticket Number and Category */
+.ticket-summary-bar {
+  box-sizing: border-box;
+  width: 100%;
+  background-color: #1C1C27;
+  border-radius: 4px;
+  padding: 24px 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+  margin-bottom: 36px;
+}
+
+.summary-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.summary-item:first-child {
+  padding-left: 28px;
+}
+
+.summary-item:nth-child(2) {
+  padding-left: 0;
+}
+
+.summary-label {
+  font-size: 0.85rem;
+  color: #FAFAFA;
+}
+
+.summary-value {
+  font-size: 1.35rem;
+  font-weight: 700;
+  color: #FAFAFA;
+}
+
+/* Details section */
+.ticket-details-section {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 36px;
+}
+
+.details-heading {
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0 0 16px 0;
+  color: #FAFAFA;
+}
+
+.details-grid {
+  box-sizing: border-box;
+  width: 100%;
+  flex: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 24px;
+}
+
+.detail-box {
+  background-color: #1C1C27;
+  border: 1px solid #2e323e;
+  border-radius: 4px;
+  min-height: 220px;
+  padding: 20px;
+}
+
+/* Image attachment box styling */
+.attachment-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 12px;
+}
+
+.attached-image {
+  width: 100%;
+  height: 100%;
+  max-height: 360px;
+  object-fit: contain;
+  border-radius: 4px;
+}
+
+.attachment-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+
+/* Bottom button & helper text */
+.ticket-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  margin-top: auto;
+}
+
+.dashboard-btn {
+  background-color: #3b82f6;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 13px 64px;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.dashboard-btn:hover {
+  background-color: #2563eb;
+}
+
+.helper-text {
+  font-size: 0.8rem;
+  color: #9ca3af;
+  margin: 0;
+}
+
+/* Row holding both the Back button and Green Tick */
+.action-buttons-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px; /* Space between the blue button and green tick */
+}
+
+.complete-tick-btn {
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.complete-tick-btn img {
+  width: 38px;
+  height: 38px;
+  display: block;
+}
+
+.complete-tick-btn:hover {
+  transform: scale(1.06);
+}
+
+
+@media (max-width: 640px) {
+  .ticket-review-wrapper {
+    padding: 24px 16px;
+  }
+
+  .ticket-card {
+    padding: 24px;
+  }
+
+  .ticket-summary-bar {
+    padding: 20px 24px;
+    grid-template-columns: 1fr;
+  }
+
+  .summary-item:first-child {
+    padding-left: 0;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+}

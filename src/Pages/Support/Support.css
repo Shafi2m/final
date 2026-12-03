@@ -1,0 +1,186 @@
+.support-body {
+    background-color: var(--background-color);
+    flex: 1;
+
+    display: flex;
+
+}
+
+.width-placeholder {
+    width: 100px;
+    margin-left: auto;
+}
+
+.title {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 70px;
+    color: black;
+}
+
+.support-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.support {
+    width: 100%;
+    max-width: 400px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5px;
+}
+
+.text-input {
+    background-color: var(--dark-blue);
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 3.77px;
+}
+
+.drop-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.drop-down {
+    width: 100%;
+    background-color: var(--dark-blue);
+    color: white;
+    border: none;
+    padding: 10px 32px 10px 10px;
+    border-radius: 3.77px;
+    cursor: pointer;
+
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+.drop-arrow {
+    width: 13px;
+    height: 13px;
+}
+
+.custom-arrow {
+    position: absolute;
+    top: 50%;
+    right: 6px;
+    transform: translateY(-50%);
+    color: white;
+    background-color: var(--red);
+    border-radius: 3.77px;
+    pointer-events: none;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.drop-arrow {
+    display: inline-block;
+
+    transition: transform 0.7s cubic-bezier(0.16, 1, 0.3, 1);
+    /* Exponential-out easing */
+}
+
+textarea.text-input {
+    resize: vertical;
+    /* Allows vertical dragging only (prevents breaking form width) */
+    min-height: 18px;
+    /* Prevents shrinking too small */
+    max-height: 400px;
+    /* Optional cap on how tall it can grow */
+    font-family: inherit;
+    /* Matches your input/page font */
+
+}
+
+.dropzone {
+    background-color: var(--dark-blue);
+    color: rgba(255, 255, 255, 0.367);
+    font-size: 14px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+    border-radius: 3.77px;
+    border: 2px dashed rgba(255, 255, 255, 0.193);
+    cursor: pointer;
+
+}
+
+.dropzone-container {
+    padding: 7px;
+    background-color: var(--dark-blue);
+    border-radius: 3.77px;
+}
+
+.dropzone.dragging {
+    background-color: rgb(28, 28, 74);
+}
+
+.dropzone-container.dragging {
+    background-color: rgb(28, 28, 74);
+}
+
+.attachment-item {
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.remove-attachment {
+    border: none;
+    background-color: var(--red);
+    border-radius: 3.77px;
+    width: 22px;
+    height: 22px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+}
+
+.attachment-list {
+    background-color: var(--dark-blue);
+    border-radius: 3.77px;
+    padding: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-submit {
+    background-color: var(--red);
+    border: none;
+    border-radius: 3.77px;
+    color: white;
+    width: 130px;
+    padding: 7px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    align-self: center;
+    margin-top: 10px;
+}
+
+.form-submit:hover {
+    background-color: rgb(187, 37, 37);
+    cursor: pointer;
+}
+
+label {
+    color: black;
+}

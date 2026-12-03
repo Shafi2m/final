@@ -1,0 +1,71 @@
+.main-header-desktop {
+    align-items: center;
+    background-color: black;
+    color: black;
+    display: flex;
+    justify-content: space-between;
+    padding: 16px
+}
+
+.main-header-desktop>nav {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    width: 100%;
+    & .nav-btn {
+        background: none;
+        border: none;
+        color: white;
+        cursor: pointer;
+        text-decoration: none;
+        transition: color .1s linear
+    }
+
+    & .nav-btn.active {
+        text-decoration: underline;
+        text-decoration-color: var(--primary-color);
+        text-decoration-thickness: 4px
+    }
+
+    & .nav-btn:hover {
+        color: var(--primary-color)
+    }
+}
+
+.main-header-desktop>nav>.nav-action-btns {
+    align-items: center;
+    display: flex;
+    gap: 24px;
+    margin-left: auto
+}
+
+@media only screen and (max-width: 790px) {
+    .nav-btn {
+        font-size:var(--txt-1)
+    }
+
+    .nav-logout {
+        border: 1px solid red;
+        font-size: var(--txt-0);
+        padding: 0;
+        width: min-content
+    }
+
+    .main-header-desktop>nav>.nav-action-btns>.highlighted-btn {
+        font-size: var(--txt-1)
+    }
+}
+
+@media only screen and (max-width: 645px) {
+    .main-header-desktop>nav {
+        flex-direction:column;
+        gap: 8px
+    }
+
+    .main-header-desktop>nav>.nav-action-btns {
+        justify-content: center;
+        width: 100%
+    }
+}
+
