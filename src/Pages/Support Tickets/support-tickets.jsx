@@ -3,7 +3,6 @@ import { Link } from "react-router-dom";
 import "./support-tickets.css";
 import Header from "../../components/header.jsx";
 import messageIcon from "../../assets/message button.svg";
-import greenCheck from "../../assets/resolved button.svg";
 import redCross from "../../assets/resolved button (1).svg";
 import viewIcon from "../../assets/View form Button.svg";
 
@@ -85,12 +84,14 @@ export default function SupportDashboard() {
                 <Link className="svg-action-btn" title="View Form" aria-label="View Form" to="/ticket-review">
                   <img src={viewIcon} alt="View Form" />
                 </Link>
-                <button className="svg-action-btn" title="Message">
+                <Link
+                  className="svg-action-btn"
+                  title="Message"
+                  aria-label="Message"
+                  to={`/messages/${encodeURIComponent(log.id)}`}
+                >
                   <img src={messageIcon} alt="Message" />
-                </button>
-                <button className="svg-action-btn" title="Mark Resolved">
-                  <img src={greenCheck} alt="Resolve" />
-                </button>
+                </Link>
               </div>
             </div>
           ))}
@@ -118,9 +119,14 @@ export default function SupportDashboard() {
                     <Link className="svg-action-btn" title="View Form" aria-label="View Form" to="/ticket-review">
                       <img src={viewIcon} alt="View Form" />
                     </Link>
-                    <button className="svg-action-btn" title="Message">
+                    <Link
+                      className="svg-action-btn"
+                      title="Message"
+                      aria-label="Message"
+                      to={`/messages/${encodeURIComponent(log.id)}`}
+                    >
                       <img src={messageIcon} alt="Message" />
-                    </button>
+                    </Link>
                     <button
                       className="svg-action-btn"
                       title="Move to Uncompleted"

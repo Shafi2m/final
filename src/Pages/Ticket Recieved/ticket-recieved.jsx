@@ -1,4 +1,5 @@
 import "./ticket-recieved.css";
+import { Link } from "react-router-dom";
 import Header from "../../components/header.jsx";
 import greentick from "../../assets/resolved button.svg";
 export default function DarkModeForm() {
@@ -42,7 +43,7 @@ export default function DarkModeForm() {
 
     {/* 4. Bottom Button */}
     <div className="ticket-footer">
-      <button className="dashboard-btn">Back to ticket dashboard</button>
+      <Link to="/Support-tickets" className="dashboard-btn">Back to ticket dashboard</Link>
       <p className="footer-note">Keep your ticket number handy if you need to contact us.</p>
     </div>
 

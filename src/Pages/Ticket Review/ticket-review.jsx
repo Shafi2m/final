@@ -70,7 +70,7 @@ export default function TicketReview({ ticket, onMarkCompleted }) {
           {/* Footer CTA with Back button shifted left & Green tick to its right */}
           <div className="ticket-actions">
             <div className="action-buttons-row">
-              <Link to="/" className="dashboard-btn">
+              <Link to="/Support-tickets" className="dashboard-btn">
                 Back to ticket dashboard
               </Link>
               <button

@@ -54,7 +54,7 @@ export default function DarkModeForm() {
 
 
     <div className="ticket-footer">
-      <button className="dashboard-btn">Back to ticket dashboard</button>
+      <Link to="/Support-tickets" className="dashboard-btn">Back to ticket dashboard</Link>
       <p className="footer-note">Keep your ticket number handy if you need to contact us.</p>
     </div>
 
